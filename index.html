@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável - Concurso SENAR-PR & SEED-PR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Agro<span>Sustentável</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#simulador">Simulador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h2>Agro Forte, Futuro Sustentável</h2>
+            <p>O equilíbrio perfeito entre a alta produtividade do campo e a preservação dos nossos recursos naturais. Conheça as práticas que transformam o Paraná.</p>
+            <button class="btn" onclick="scrollToSection('simulador')">Simular Meu Impacto</button>
+        </div>
+    </section>
+
+    <main>
+        
+        <section id="pilares">
+            <h2 class="section-title">O Equilíbrio em Prática</h2>
+            <div class="grid-pilares">
+                <div class="card">
+                    <h3>Produção Eficiente</h3>
+                    <p>Uso de tecnologias de precisão, maquinários modernos e técnicas que aumentam a colheita por hectare sem a necessidade de abrir novas áreas de mata nativa.</p>
+                </div>
+                <div class="card">
+                    <h3>Preservação Ambiental</h3>
+                    <p>Manutenção das Áreas de Preservação Permanente (APPs), proteção de nascentes de água e respeito à biodiversidade local dentro das propriedades rurais.</p>
+                </div>
+                <div class="card">
+                    <h3>Tecnologia Verde</h3>
+                    <p>Adoção de bioinsumos, rotação de culturas, plantio direto e o reaproveitamento de resíduos orgânicos para geração de bioenergia limpa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="simulador">
+            <h2 class="section-title">Simulador de Impacto Agro Sustentável</h2>
+            <div class="simulador-box">
+                <p style="margin-bottom: 20px; text-align: center; color: #555;">Veja como pequenas mudanças tecnológicas ajudam a poupar recursos naturais no campo.</p>
+                
+                <div class="form-group">
+                    <label for="tamanho-propriedade">Tamanho estimado da propriedade (em hectares):</label>
+                    <input type="number" id="tamanho-propriedade" placeholder="Ex: 50" min="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="pratica-sustentavel">Escolha uma prática sustentável:</label>
+                    <select id="pratica-sustentavel">
+                        <option value="direto">Plantio Direto (Economia de Água e Solo)</option>
+                        <option value="solar">Instalação de Energia Solar Fotovoltaica</option>
+                        <option value="residuos">Manejo de Resíduos (Produção de Biofertilizante)</option>
+                    </select>
+                </div>
+
+                <button class="btn" style="width: 100%;" onclick="calcularImpacto()">Calcular Benefício Ambiental</button>
+
+                <div id="resultado-simulacao"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Concurso de Programação SENAR-PR & SEED-PR.</p>
+        <p style="font-size: 0.8rem; margin-top: 5px; color: var(--verde-claro);">Desenvolvido como modelo de front-end focado em sustentabilidade no campo.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
